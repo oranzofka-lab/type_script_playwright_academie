@@ -12,4 +12,9 @@ export class Bathroom {
     console.log(`Návštěvník ${this.visitorName} se vrací do vstupní haly.`);
     return new EntryHall(this.visitorName);
   }
+
+  washHands() {
+    console.log(`Návštěvník ${this.visitorName} si umyl/a ruce.`);
+    return this;
+  }
 }
